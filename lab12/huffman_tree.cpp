@@ -1,3 +1,12 @@
+/*
+f 1110001 but i got 1011111
+d 10111 but i got 11100
+. 111001 but i got 101110
+K 1110000 but i got 1011110
+, 100100 but i got 100010
+r 100011 but i got 100101
+*/
+
 #include <bits/stdc++.h>
 using namespace std;
 typedef long long ll;
